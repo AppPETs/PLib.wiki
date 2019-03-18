@@ -1,8 +1,8 @@
 <!-- ======== START OF CLASS DATA ======== -->
 <div class="header">
-<h2 title="Class SymmeticKeyHandler" class="title">Class SymmeticKeyHandler</h2>
+<h2 title="Class SymmetricKeyHandler" class="title">Class SymmetricKeyHandler</h2>
 </div>
-<pre>public class <span class="typeNameLabel">SymmeticKeyHandler</span>
+<pre>public class <span class="typeNameLabel">SymmetricKeyHandler</span>
 extends java.lang.Object</pre>
 </li>
 </ul>
@@ -42,7 +42,7 @@ extends java.lang.Object</pre>
 <th class="colOne" scope="col">Constructor and Description</th>
 </tr>
 <tr class="altColor">
-<td class="colOne"><code><span class="memberNameLink">SymmeticKeyHandler</a></span>()</code>&nbsp;</td>
+<td class="colOne"><code><span class="memberNameLink">SymmetricKeyHandler</a></span>()</code>&nbsp;</td>
 </tr>
 </table>
 </li>
@@ -89,11 +89,11 @@ extends java.lang.Object</pre>
 
 <!-- ========= CONSTRUCTOR DETAIL ======== -->
 <h3>Constructor Detail</h3>
-<a name="SymmeticKeyHandler--">
+<a name="SymmetricKeyHandler--">
 <!--   -->
 </a>
-<h4>SymmeticKeyHandler</h4>
-<pre>public&nbsp;SymmeticKeyHandler()</pre>
+<h4>SymmetricKeyHandler</h4>
+<pre>public&nbsp;SymmetricKeyHandler()</pre>
 </li>
 </ul>
 </li>
